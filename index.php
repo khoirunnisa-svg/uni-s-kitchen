@@ -128,6 +128,6 @@
     <div class="footer">
         <p>&copy; 2026 Uni's Kitchen. All rights reserved.</p>
     </div>
-<!-- tes kontribusi ridwan -->
+
 </body>
 </html>
