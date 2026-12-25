@@ -102,6 +102,12 @@
     </style>
 </head>
 <body>
+    <nav style="background:#4A3B32; padding:12px 20px; display:flex; gap:20px; justify-content:center;">
+    <a href="/uni-kitchen/index.php" style="color:#FDFBF7; text-decoration:none; font-weight:600;">Home</a>
+    <a href="/uni-kitchen/pages/menu.php" style="color:#FDFBF7; text-decoration:none; font-weight:600;">Menu</a>
+    <a href="/uni-kitchen/pages/keranjang.php" style="color:#FDFBF7; text-decoration:none; font-weight:600;">Keranjang</a>
+    <a href="/uni-kitchen/admin/login.php" style="color:#FDFBF7; text-decoration:none; font-weight:600;">Admin</a>
+</nav>
 
     <!-- Section Hero -->
     <div class="hero">
